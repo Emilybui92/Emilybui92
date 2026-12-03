@@ -26,6 +26,20 @@ Both are unpublished academic research projects.
 - **Brandeis University** — M.S. Business Analytics, expected December 2027
 - **University of South Florida** — B.S. Economics & Quantitative Econometrics and Business, May 2026
 
+## Academic leadership & activities
+
+- **Investment Club at USF — Senior Portfolio Manager (Equity Research)** | Jan 2023 – Dec 2024  
+  Managed a 22-stock student investment portfolio with $600K in AUM, applying fundamental valuation, portfolio construction and risk-adjusted analysis.
+- **Scholars of Finance at USF — Co-founder & Executive Vice President** | Aug 2023 – Aug 2024  
+  Co-founded the chapter and partnered with finance professionals to develop leadership programs and student engagement initiatives.
+
+## Competitions
+
+- **KPMG USA Consulting Case Competition — Top 5 nationally (2023)**  
+  Ranked among the top five of 30 teams; developed a three-year Banking-as-a-Service strategy for a regional bank using cost and customer-acquisition modeling.
+- **CFA Institute Research Challenge — Boston Local Competition (2026)**  
+  Equity research on American Tower (NYSE: AMT), focusing on business fundamentals, financial analysis, industry dynamics and investment risks.
+
 ## Technical interests
 
 `Python` · `R` · `SQL` · `Excel` · `Tableau` · `Aladdin`
